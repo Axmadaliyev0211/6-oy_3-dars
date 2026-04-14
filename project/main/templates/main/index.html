@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<h1 style="color: darkorchid;">Mashinalar</h1>
+
+<ul>
+{% for car in cars %}
+
+    <li><h2 style="color: blue;"> Brand: {{ car.brand }} </h2>
+        <li> 
+            <h3 style="color: green;">Model: {{ car.model }} </h3>
+            <h3 style="color: green;">Year: {{ car.year }} </h3>
+            
+         </li>
+        <a href="{% url 'detail' car.id %}"><h3 style="color: brown;">Batafsil</h3></a>
+        <a href=" {% url 'about' car.id %} "><h3 style="color: chocolate;">Biz haqimizda</h3></a>
+    
+    </li>
+
+    
+
+{% endfor %}
+
+</ul>
+
+
+</body>
+</html>
